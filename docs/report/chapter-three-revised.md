@@ -111,11 +111,11 @@ Figure 3.2 shows the content review and publication workflow, which is the core 
 
 ### 3.4.1 Architecture Diagram, Database Design, and Other Diagrams
 
-**System architecture.** Nuru used a three-tier client-server architecture (Figure 3.3). The presentation tier consisted of a React and TypeScript web application, hosted on Vercel, and an Expo and React Native mobile prototype. Both clients communicated over HTTPS with a single JSON application programming interface built with Django REST Framework and hosted on Render. The API validated input, enforced permissions, and applied the publication rules before reading from or writing to a PostgreSQL database, also hosted on Render. External publications were consulted manually by administrators when preparing entries; the system had no automated connection to them.
+**System architecture.** Nuru used a three-tier client-server architecture (Figure 3.3). The presentation tier consisted of a React and TypeScript web application, hosted on Vercel, and an Expo and React Native mobile prototype. Both clients sent REST requests over HTTPS and exchanged JSON with a single API built with Django REST Framework and hosted on Render. The API validated input, enforced permissions, and applied publication rules before reading from or writing to PostgreSQL, also hosted on Render. Django connected to PostgreSQL using the psycopg2 driver and PostgreSQL protocol; database transport encryption was not independently verified for this study. External publications were consulted manually by administrators when preparing entries; the system had no automated connection to them.
 
 [FIGURE 3.3: System architecture — see diagrams file.]
 
-**Use cases.** The system had two actors (Figure 3.4). Information users could browse by category, search and filter by destination, read entries with their sources and dates, follow step guides, save entries, change language, and report a problem. Administrators could sign in, manage entries, categories, and destinations, record source reviews, publish or unpublish entries, view revision history, and resolve reports.
+**Use cases.** The system had two actors (Figure 3.4). Information users could browse by category, search and filter by destination, read entries with their sources and dates, follow step guides, save entries, change language, and report a problem. Administrators could sign in, manage entries, categories, and destinations, record source reviews, publish or unpublish entries, view revision history, and resolve reports. The accompanying description lists the functions so they remain legible if the figure is viewed at reduced size.
 
 [FIGURE 3.4: Use case diagram — see diagrams file.]
 

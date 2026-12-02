@@ -22,10 +22,10 @@ The aim of this study was to design, develop, and evaluate a prototype digital r
 
 ### 1.3.2 Specific Objectives
 
-1. To investigate the return-related information needs, current information sources, access challenges, and system requirements of potential users in Mahama.
-2. To design and develop a system that enables users to find return-related information by topic and intended destination, and to view each entry's source, source publication date, and date last checked.
-3. To implement administrative functions for creating, categorizing, and updating information, recording source checks against the current version of each entry before publication, withdrawing or marking entries as outdated, and resolving user reports of problems.
-4. To evaluate the prototype against the identified requirements, with particular attention to whether users can find, understand, and assess relevant information, as well as the system's functionality, usability, accessibility, and responsiveness.
+1. To identify, through an online questionnaire completed between 10 and 15 November 2026 by 25 adult ALU students with current or previous experience of Mahama, their return-related information needs, information sources, access challenges, and preferred languages.
+2. To design and implement by November 2026 a responsive web prototype and mobile companion that support category browsing, keyword search, destination filtering, and display of each entry's source and relevant dates.
+3. To implement by November 2026 administrator functions for version-specific source review, publication control, revision history, and public issue reporting and resolution, with publication requiring a suitable review for the current content version.
+4. To evaluate the prototype by 15 November 2026 using 30 automated tests, accessibility and responsiveness checks, and five remote usability sessions, measuring unaided task completion against an 80% target and understanding of what a last-checked date establishes against an 80% target.
 
 ## 1.4 Research Questions
 
